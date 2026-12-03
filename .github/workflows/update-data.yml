@@ -1,9 +1,8 @@
 name: Check for Hero Updates
 
 on:
-  schedule:
-    # Runs daily at 03:25 UTC (~7:25 PM PDT / 8:25 PM PST)
-    - cron: "25 3 * * *"
+  # Railway cron triggers this manually
+  # Scheduled GitHub actions cancels their schedule after 2 months of repo inactivity
   workflow_dispatch: # Allows manual trigger from GitHub UI anytime
 
 permissions:
