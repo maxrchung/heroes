@@ -9840,13 +9840,13 @@
         "icon": "/images/storm_ui_icon_medivh_arcanemissile.avif",
         "cooldown": "Cooldown: 7s",
         "cost": "Mana: 50",
-        "description": "Launch a rift that deals 185 damage to enemies in its path. If an enemy Hero is hit, reduce its cooldown by 5 seconds and refund 50 Mana.\n\nQuest: Hit 40 enemy Heroes with Arcane Rift without dying.\n\nReward: Permanently increase the damage dealt by 75 and cooldown reduction for hitting a Hero by 1 second."
+        "description": "Launch a rift that deals 200 damage to enemies in its path. If an enemy Hero is hit, reduce its cooldown by 5 seconds and refund 50 Mana.\n\nQuest: Hit 40 enemy Heroes with Arcane Rift without dying.\n\nReward: Permanently increase the damage dealt by 75 and cooldown reduction for hitting a Hero by 1 second."
       },
       {
         "name": "Force of Will",
         "hotkey": "W",
         "icon": "/images/storm_ui_icon_medivh_forceofwill.avif",
-        "cooldown": "Cooldown: 8s",
+        "cooldown": "Cooldown: 7.5s",
         "cost": "Mana: 60",
         "description": "Protect an allied Hero from all damage for 1.5 seconds. Upon expiration, Force of Will heals the target for 20% of the damage it absorbed."
       },
@@ -13295,7 +13295,7 @@
         {
           "name": "Fetid Touch",
           "icon": "/images/storm_ui_icon_stukov_weightedpustule.avif",
-          "description": "Basic Attacks become ranged and Slow enemies by 20% for 1.5 seconds, but deal 35% less damage. This effect can be toggled.\n\nQuest: Hit Heroes with Weighted Pustule.\n\nReward: After hitting 15 Heroes, reduce the cooldown of Weighted Pustule by 5 seconds and remove its Mana cost."
+          "description": "Basic Attacks become ranged and Slow enemies by 20% for 1.5 seconds, but deal 35% less damage. This effect can be toggled.\n\nQuest: Hit Heroes with Weighted Pustule.\n\nReward: After hitting 15 Heroes, reduce the cooldown of Weighted Pustule by 6 seconds and remove its Mana cost."
         },
         {
           "name": "Low Blow",
@@ -14161,7 +14161,7 @@
         {
           "name": "Bomb Toss",
           "icon": "/images/storm_ui_icon_gazlowe_explodiumcharge.avif",
-          "description": "Xplodium Charge cooldown is reduced by 3 seconds and launches 2 more bombs when it detonates."
+          "description": "Xplodium Charge cooldown is reduced by 2 seconds and launches 2 more bombs when it detonates."
         }
       ]
     }
@@ -16108,7 +16108,7 @@
         {
           "name": "Cold Feet",
           "icon": "/images/storm_ui_icon_xalatath_q_shadowmark.avif",
-          "description": "+2s Shadow Mark Duration\n\nHeroes afflicted by Shadow Mark have their Movement Speed reduced by 25%."
+          "description": "+2s Shadow Mark Duration\n\nHeroes afflicted by Shadow Mark have their Movement Speed reduced by 25% for 4 seconds."
         },
         {
           "name": "Dark Barrier",
